@@ -92,7 +92,7 @@ Se ocorrer um erro ao criar ou atualizar a estrutura, os dados preenchidos no Wi
    *   **Motivos de Pendências:** Defina motivos customizados para pausar os chamados.
    *   **Modelos de Notificação:** Copie ou edite modelos e traduções usados pelas notificações. Esses modelos são globais no GLPI.
    *   **Notificações:** Ajuste ou sobrescreva os alertas de e-mail do setor.
-  *   **Formulários:** Gerencie formulários (do Formcreator) vinculados ao setor.
+  *   **Formulários:** Gerencie formulários vinculados ao setor. Em **Copiar de...**, apenas formulários não excluídos são exibidos, incluindo os inativos. O campo **Ativo** carrega o estado do formulário selecionado e define o estado do novo clone.
 
 Em cada aba de configuração, clique em **Salvar** para salvar e aplicar as alterações à entidade.
 

@@ -92,7 +92,7 @@ If creating or updating the structure fails, the Wizard keeps the submitted data
    *   **Pending Reasons:** Define customized reasons for pausing tickets.
    *   **Notification Templates:** Copy or edit templates and translations used by notifications. These templates are global in GLPI.
    *   **Notifications:** Adjust or override sector e-mail alerts.
-   *   **Standard Forms:** Manage forms (from Formcreator) linked to the sector.
+   *   **Standard Forms:** Manage forms linked to the sector. **Copy from...** lists only non-deleted forms, including inactive ones. The **Active** field loads the selected form's status and determines the new clone's status.
 
 In each configuration tab, click **Save** to save and apply changes to the entity.
 

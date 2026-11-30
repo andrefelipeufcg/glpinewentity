@@ -419,11 +419,15 @@ class Sector extends SectorBase {
                     : $entRow['name'];
             }
 
-            $iterator = $DB->request([
+            $modelQuery = [
                 'SELECT' => $tabnum == 7 ? ['id', 'name'] : ['id', 'name', 'entities_id'],
                 'FROM'   => $tableName,
                 'ORDER'  => 'name ASC'
-            ]);
+            ];
+            if ($tabnum == 6) {
+                $modelQuery['WHERE'] = ['is_deleted' => 0];
+            }
+            $iterator = $DB->request($modelQuery);
             // Agrupado por entidade; modelos "[Padrão]" vêm primeiro dentro de cada grupo.
             $groupsPadrao = [];
             $groupsNormal = [];
