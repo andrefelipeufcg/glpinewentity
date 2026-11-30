@@ -267,6 +267,7 @@ class FormBuilder
             'forms_categories_id' => $categoryId,
             'illustration'        => $illustration,
             'is_active'           => $isActive,
+            'is_deleted'          => 0,
             'is_recursive'        => 1
         ];
 
