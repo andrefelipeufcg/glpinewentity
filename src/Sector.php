@@ -433,10 +433,11 @@ class Sector extends SectorBase {
                     continue;
                 }
                 $entityId = (int)($row['entities_id'] ?? 0);
+                $modelLabel = $tabnum == 6 ? $row['name'] . ' - ID ' . (int)$row['id'] : $row['name'];
                 if (preg_match('/^\[padr(?:a|ã)o\]/iu', $row['name'])) {
-                    $groupsPadrao[$entityId][$row['id']] = $row['name'];
+                    $groupsPadrao[$entityId][$row['id']] = $modelLabel;
                 } else {
-                    $groupsNormal[$entityId][$row['id']] = $row['name'];
+                    $groupsNormal[$entityId][$row['id']] = $modelLabel;
                 }
             }
             $entityIdsWithModels = array_unique(array_merge(array_keys($groupsPadrao), array_keys($groupsNormal)));
